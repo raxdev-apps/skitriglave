@@ -13,15 +13,15 @@
   <meta name="robots" content="noindex, nofollow">
   
   <script>try{var q=JSON.parse(localStorage.getItem("skitest1.settings")||"{}").theme;document.documentElement.dataset.theme=q||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){document.documentElement.dataset.theme="light"}</script>
-  <link rel="preload" as="image" type="image/webp" href="intro/hero-p.webp?v=t6" media="(max-aspect-ratio: 1/1)" fetchpriority="high"><link rel="preload" as="image" type="image/webp" href="intro/hero-l.webp?v=t6" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
+  <link rel="preload" as="image" type="image/webp" href="intro/hero-p.webp?v=t7" media="(max-aspect-ratio: 1/1)" fetchpriority="high"><link rel="preload" as="image" type="image/webp" href="intro/hero-l.webp?v=t7" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
   <link rel="preload" as="font" type="font/woff2" href="f/barlow-condensed-latin-700-normal.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="f/barlow-latin-500-normal.woff2" crossorigin>
-  <link rel="stylesheet" href="app.css?v=t6">
-  <link rel="icon" href="icons/icon-192.png?v=t6"><link rel="apple-touch-icon" href="icons/icon-192.png?v=t6">
+  <link rel="stylesheet" href="app.css?v=t7">
+  <link rel="icon" href="icons/icon-192.png?v=t7"><link rel="apple-touch-icon" href="icons/icon-192.png?v=t7">
   <!-- RAXDEV Cloud: ena Google prijava, oblak in skupna trgovina. Mora biti pred igro (defer ohrani vrstni red). -->
 
   <!-- Three.js prek import map (vsi moduli: import * as THREE from 'three') -->
   
-<script>window.__TEST=1</script><style>#introPlay{display:none!important}.in-more{background:rgba(255,255,255,.82);border-radius:20px;padding:6px 16px!important}.in-title h1{margin-bottom:.12em!important}.in-modes{grid-template-columns:1fr!important}.in-title h1{font-size:clamp(58px,17.5vw,132px)!important}</style>
+<script>window.__TEST=1</script><script defer src="https://raxdev-apps.github.io/assets/rx-cloud/rx-cloud.js"></script><style>#introPlay{display:none!important}.in-more{background:rgba(255,255,255,.82);border-radius:20px;padding:6px 16px!important}.in-title h1{margin-bottom:.12em!important}.in-modes{grid-template-columns:1fr!important}.in-title h1{font-size:clamp(58px,17.5vw,132px)!important}</style>
 </head>
 <body class="mode-build is-loading">
 
@@ -89,7 +89,7 @@
   <div id="loader" class="loader intro">
     <div class="in-scroll">
       <section class="in-hero">
-        <picture><source media="(min-aspect-ratio: 1/1)" srcset="intro/hero-l.webp?v=t6"><img src="intro/hero-p.webp?v=t6" alt="" fetchpriority="high"></picture>
+        <picture><source media="(min-aspect-ratio: 1/1)" srcset="intro/hero-l.webp?v=t7"><img src="intro/hero-p.webp?v=t7" alt="" fetchpriority="high"></picture>
         <div class="in-title"><h1>SkiTriglave</h1><p class="in-sub">Triglav · Kredarica · Krma</p><p data-in="tag">Z vrha Triglava v Krmo. V vremenu, kakršno je tam zdaj.</p></div>
         <a class="in-more" href="#inHow"><span data-in="more">Kratka navodila</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></a>
       </section>
@@ -111,7 +111,7 @@
           <div class="looks" role="radiogroup" data-looks><button type="button" role="radio" data-look="light"><i class="lk lk-l"><b></b><u></u><s></s></i><span data-l="light">Svetel</span></button><button type="button" role="radio" data-look="dark"><i class="lk lk-d"><b></b><u></u><s></s></i><span data-l="dark">Temen</span></button></div>
           <div class="lang-inline" role="group" aria-label="Jezik / Language"><button class="chip is-active" data-lang="sl">Slovenščina</button><button class="chip" data-lang="en">English</button><button class="chip" data-lang="de">Deutsch</button></div>
         </div>
-        <p class="in-save" data-in="save">Testna različica. Igra se shranjuje v tej napravi.</p>
+        <p class="in-save" data-in="save">Testna različica. Ob prijavi z Google se rekord in življenja shranijo v tvoj račun.</p>
         <p class="loader-credit" data-in="unof">Neuradna igra. Ni povezana s Triglavskim narodnim parkom.</p>
         <p class="loader-credit">Karta © OpenStreetMap contributors (ODbL). Relief in drevesa: GURS, lidar CLSS (CC BY 4.0). Okolica: Terrain Tiles. Vreme: ARSO, MET Norway (CC BY 4.0). RAXDEV.</p>
         <input type="checkbox" id="loaderOfflineMode" hidden />
@@ -124,13 +124,13 @@
   <script>window.__IN = {
   sl: { tag: "Z vrha Triglava v Krmo. V vremenu, kakršno je tam zdaj.", more: "Kratka navodila", how: "Kako se igra", h1: "Izberi začetek", p1: "Na karti izberi vrh, Kredarico ali katero koli točko na snegu.", h2: "Smučaj", p2: "Gora je v merilu 1 : 1, iz pravih višinskih podatkov.", h3: "Pravo vreme", p3: "Temperatura, veter in nebo so z meritev na Kredarici.", ctl: "Smučanje",
     c1: "Zavijaj", c1t: "Drži veliki gumb levo ali desno", c1k: "Tipki ← in →", c2: "Zaviraj", c2t: "Drži gumb Zavora", c2k: "Tipka ↓", c3: "Skoči", c3t: "Potegni prst navzgor", c3k: "Drži in spusti preslednico", c4: "Smuk", c4t: "Ko pelješ naravnost, gre smučar v smuk sam.", c4k: "Tipka F in puščici ali drži gumb Smuk in ga vleci",
-    save: "Testna različica. Igra se shranjuje v tej napravi.", go: "Začni", soon: "Začnem, ko bo naloženo", mTy: "Zgradi in vodi smučišče", mLs: "S Triglava v Krmo", unof: "Neuradna igra. Ni povezana s Triglavskim narodnim parkom." },
+    save: "Testna različica. Ob prijavi z Google se rekord in življenja shranijo v tvoj račun.", go: "Začni", soon: "Začnem, ko bo naloženo", mTy: "Zgradi in vodi smučišče", mLs: "S Triglava v Krmo", unof: "Neuradna igra. Ni povezana s Triglavskim narodnim parkom." },
   en: { tag: "From the top of Triglav into the Krma valley, in the weather up there right now.", more: "Quick guide", how: "How to play", h1: "Pick a start", p1: "Choose the summit, Kredarica or any spot on the snow.", h2: "Ski", p2: "The mountain is at 1 : 1 scale, built from real elevation data.", h3: "Real weather", p3: "Temperature, wind and sky come from measurements at Kredarica.", ctl: "Skiing",
     c1: "Turn", c1t: "Hold the big left or right button", c1k: "← and → keys", c2: "Brake", c2t: "Hold the Brake button", c2k: "↓ key", c3: "Jump", c3t: "Swipe up", c3k: "Hold and release the space bar", c4: "Tuck", c4t: "Ski straight and the skier tucks by himself.", c4k: "F key and arrows, or hold the Tuck button and drag",
-    save: "Test version. The game saves on this device.", go: "Start", soon: "Starting once loaded", mTy: "Build and run the resort", mLs: "From Triglav to Krma", unof: "Unofficial game. Not affiliated with Triglav National Park." },
+    save: "Test version. Sign in with Google to save your best time and lives to your account.", go: "Start", soon: "Starting once loaded", mTy: "Build and run the resort", mLs: "From Triglav to Krma", unof: "Unofficial game. Not affiliated with Triglav National Park." },
   de: { tag: "Vom Triglav ins Krma-Tal, im Wetter, das dort gerade herrscht.", more: "Kurzanleitung", how: "So wird gespielt", h1: "Start wählen", p1: "Wähle den Gipfel, Kredarica oder einen beliebigen Punkt im Schnee.", h2: "Fahren", p2: "Der Berg ist im Maßstab 1 : 1, aus echten Höhendaten.", h3: "Echtes Wetter", p3: "Temperatur, Wind und Himmel stammen von Messungen auf der Kredarica.", ctl: "Skifahren",
     c1: "Lenken", c1t: "Große Taste links oder rechts halten", c1k: "Tasten ← und →", c2: "Bremsen", c2t: "Taste Bremse halten", c2k: "Taste ↓", c3: "Springen", c3t: "Nach oben wischen", c3k: "Leertaste halten und loslassen", c4: "Hocke", c4t: "Geradeaus geht der Fahrer von selbst in die Hocke.", c4k: "Taste F und Pfeiltasten oder Hocke-Knopf halten und ziehen",
-    save: "Testversion. Das Spiel speichert auf diesem Gerät.", go: "Start", soon: "Startet nach dem Laden", mTy: "Baue und leite das Skigebiet", mLs: "Vom Triglav nach Krma", unof: "Inoffizielles Spiel. Keine Verbindung zum Nationalpark Triglav." }
+    save: "Testversion. Mit Google-Anmeldung werden Bestzeit und Leben in deinem Konto gespeichert.", go: "Start", soon: "Startet nach dem Laden", mTy: "Baue und leite das Skigebiet", mLs: "Vom Triglav nach Krma", unof: "Inoffizielles Spiel. Keine Verbindung zum Nationalpark Triglav." }
 };
 (()=>{let l="";try{l=localStorage.getItem("skitest1.lang")||""}catch(e){}if(!__IN[l])l=(navigator.language||"").slice(0,2)==="de"?"de":"sl";const T=__IN[l],k=!matchMedia("(pointer: coarse)").matches;document.querySelectorAll("[data-in]").forEach((e)=>{e.textContent=T[(k&&e.dataset.ink)||e.dataset.in]||""})})()</script>
 
@@ -686,6 +686,6 @@
     <div class="fatal"><div class="glass fatal-card"><h2>JavaScript je izklopljen</h2><p>Alpine Tycoon 3.3 potrebuje JavaScript in WebGL.</p></div></div>
   </noscript>
 
-  <script type="module" src="app.js?v=t6"></script>
+  <script type="module" src="app.js?v=t7"></script>
 </body>
 </html>
